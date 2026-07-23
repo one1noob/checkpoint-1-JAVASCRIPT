@@ -1,0 +1,43 @@
+//first lvl: 
+function bitwiseAND(n1, n2) {
+  return n1 & n2;
+}
+
+function bitwiseOR(n1, n2) {
+  return n1 | n2;
+}
+
+function bitwiseXOR(n1, n2) {
+  return
+//(j'ai pas su)
+}
+//examples:
+console.log(bitwiseAND(7,6))
+console.log(bitwiseOR(56,7))
+console.log(bitwiseXOR(-5,3))
+
+//second lvl:
+function redundant(string){
+return(string)
+//exemples
+const fruit1= redundant("apple")
+console.log(fruit1)
+const fruit2= redundant("pear")
+console.log(fruit2)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
